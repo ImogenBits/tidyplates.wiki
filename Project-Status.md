@@ -1,0 +1,1 @@
+If you're wondering why some bug hasn't been fixed in a while or if this addon is completely abandoned, I've explained the situation in [this thread](https://github.com/ImogenBits/tidyplates/issues/43).
